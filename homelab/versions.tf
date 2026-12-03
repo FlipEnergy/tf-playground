@@ -10,7 +10,7 @@ terraform {
     # }
     b2 = {
       source  = "backblaze/b2"
-      version = "~> 0.14"
+      version = "~> 0.15"
     }
   }
   required_version = "~> 1.13.0"
